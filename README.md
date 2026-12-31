@@ -15,6 +15,8 @@
 
 Java / Spring Boot · Python / FastAPI · Node.js · Vue · React · PostgreSQL · MQTT · RabbitMQ · TDengine · Docker
 
-## 博客
+## 当前关注
 
-[blog.silaslabs.com](https://blog.silaslabs.com)
+- 储能与工厂 EMS：电表/水表/气表采集、时序数据存储与能耗分析
+- 工业网络基础：子网划分、VLAN、网关与现场部署
+- AI 工具在制造业的落地：图纸识别、询价报价、知识库检索
